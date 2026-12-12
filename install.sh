@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO="kitsadanpu-oss/stash-releases"
+REPO="stashlab-app/stash-releases"
 APP_NAME="Stash.app"
 INSTALL_DIR="/Applications"
 INSTALL_PATH="${INSTALL_DIR}/${APP_NAME}"
