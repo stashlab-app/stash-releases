@@ -1,0 +1,63 @@
+name: Feedback or idea
+description: Suggest an improvement or tell us what feels confusing
+title: "[Feedback]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We'd love to hear how Stash fits into your work. Found something broken? Please use **Bug report** instead.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is this about?
+      options:
+        - New feature idea
+        - Something is confusing or hard to use
+        - Design and visuals
+        - Speed and performance
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to do?
+      description: Describe the task or situation, not the solution yet.
+      placeholder: "e.g. I collect references for a client project and want to share a set with my team."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain
+    attributes:
+      label: What makes it hard today?
+      placeholder: "e.g. I have to export each image one by one."
+    validations:
+      required: false
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggestion
+      description: How do you imagine it could work? Optional.
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or references
+      description: Drag and drop images, or link to apps that do this well.
+    validations:
+      required: false
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Stash version
+      placeholder: "e.g. v0.1.3"
+    validations:
+      required: false
